@@ -10,4 +10,4 @@ Each lab focuses on one or two concepts. Everything was applied to a sandbox AWS
 | [lab-03](lab-03) | Renaming a resource without destroying it (`moved` block) |
 | [lab-04](lab-04) | `count`, data sources, `cidrsubnet()` on a small VPC |
 
-Write-up: TODO link to the dev.to post
+Write-up: [dev.to](https://dev.to/filekk/from-reverse-engineering-ais-terraform-to-writing-my-own-k2p)
